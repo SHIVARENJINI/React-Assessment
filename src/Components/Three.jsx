@@ -1,9 +1,17 @@
 import React from 'react'
 
-function Three() {
+function Three(props) {
   return (
-    <div>
-      
+    <div className="course-card">
+
+      <h2>Course Details</h2>
+
+      <p>Course Name: {props.name}</p>
+
+      <p>Trainer: {props.trainer}</p>
+
+      <p>Duration: {props.duration}</p>
+
     </div>
   )
 }

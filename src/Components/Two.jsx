@@ -10,9 +10,9 @@ function Two() {
   return (
     <div>
       <h1>Employee Details</h1>
-      {employees.map((employee)=>{
+      {employees.map((employee)=>(
         <h2 key={employee.id}>{employee.name}</h2>
-      })}
+      ))}
 
     </div>
   )
